@@ -1,0 +1,6 @@
+Python is a popular programming language.
+A generator yields values one at a time.
+This line is about file handling.
+Python generators are memory efficient.
+Regular expressions can search text.
+A large file can be processed line by line.
