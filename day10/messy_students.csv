@@ -1,0 +1,21 @@
+student_id,name,age,gender,department,marks
+1,  anita ,20,Female, computer science ,88
+2,RAHUL,21,male,ECE,91
+3,Meena,19,FEMALE, ece ,76
+4, arjun,twenty,Male,Mechanical,82
+5,Divya ,,female,Computer Science,95
+6,Kiran,22,M,MECH,67
+7,Sanjay,20,Male,CSE,105
+8,Priya,19,F,ECE,absent
+9,Vijay,23,male,Mechanical,72
+10,Nisha,21,Female,CSE,89
+11,Ravi,18,Male,ECE,54
+12,Farah,24,Female,Mechanical,80
+13,John,-5,Male,CSE,61
+14,Asha,20,female,ECE,
+15,  anita ,20,Female, computer science ,88
+16,Mohan,22,male,Mech,35
+17,Lakshmi,19,F,Computer Science,97
+18,Peter,21,Male,ECE,73
+19,Sara,25,female,Mechanical,86
+20,Gopal,20,Male,CSE,42
